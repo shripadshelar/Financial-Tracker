@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">FinanceFlow</h1>
+                <nav class="nav">
+                    <button class="nav-btn active" data-section="dashboard">Dashboard</button>
+                    <button class="nav-btn" data-section="expenses">Expenses</button>
+                    <button class="nav-btn" data-section="budget">Budget</button>
+                    <button class="nav-btn" data-section="investments">Investments</button>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="section active">
+                <!-- Summary Cards -->
+                <div class="summary-grid">
+                    <div class="summary-card income">
+                        <div class="card-icon">💰</div>
+                        <div class="card-content">
+                            <h3 class="card-label">Total Income</h3>
+                            <p class="card-value"> 15,420</p>
+                            <span class="card-meta">+5.2% this month</span>
+                        </div>
+                    </div>
+                    <div class="summary-card expenses">
+                        <div class="card-icon">💸</div>
+                        <div class="card-content">
+                            <h3 class="card-label">Total Expenses</h3>
+                            <p class="card-value"> 8,920</p>
+                            <span class="card-meta">-2.1% from last month</span>
+                        </div>
+                    </div>
+                    <div class="summary-card savings">
+                        <div class="card-icon">🏦</div>
+                        <div class="card-content">
+                            <h3 class="card-label">Savings</h3>
+                            <p class="card-value">6,500</p>
+                            <span class="card-meta">58% of income</span>
+                        </div>
+                    </div>
+                    <div class="summary-card investment">
+                        <div class="card-icon">📈</div>
+                        <div class="card-content">
+                            <h3 class="card-label">Investments</h3>
+                            <p class="card-value">45,320</p>
+                            <span class="card-meta">+12.8% growth</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Section -->
+                <div class="charts-grid">
+                    <!-- Expense Breakdown -->
+                    <div class="chart-container">
+                        <h2 class="chart-title">Expense Breakdown</h2>
+                        <div class="expense-chart">
+                            <div class="chart-bar">
+                                <div class="bar-segment housing" style="width: 35%;">
+                                    <span class="bar-label">35%</span>
+                                </div>
+                                <div class="bar-segment food" style="width: 20%;">
+                                    <span class="bar-label">20%</span>
+                                </div>
+                                <div class="bar-segment transport" style="width: 18%;">
+                                    <span class="bar-label">18%</span>
+                                </div>
+                                <div class="bar-segment utilities" style="width: 12%;">
+                                    <span class="bar-label">12%</span>
+                                </div>
+                                <div class="bar-segment other" style="width: 15%;">
+                                    <span class="bar-label">15%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="chart-legend">
+                            <div class="legend-item">
+                                <span class="legend-color housing"></span>
+                                <span>Housing</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color food"></span>
+                                <span>Food</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color transport"></span>
+                                <span>Transport</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color utilities"></span>
+                                <span>Utilities</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color other"></span>
+                                <span>Other</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Monthly Trend -->
+                    <div class="chart-container">
+                        <h2 class="chart-title">Monthly Trend</h2>
+                        <div class="line-chart">
+                            <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid meet">
+                                <polyline points="20,160 70,120 120,140 170,80 220,100 270,50 320,70 370,30" 
+                                    fill="none" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="20" cy="160" r="4" fill="#10b981"/>
+                                <circle cx="70" cy="120" r="4" fill="#10b981"/>
+                                <circle cx="120" cy="140" r="4" fill="#10b981"/>
+                                <circle cx="170" cy="80" r="4" fill="#10b981"/>
+                                <circle cx="220" cy="100" r="4" fill="#10b981"/>
+                                <circle cx="270" cy="50" r="4" fill="#10b981"/>
+                                <circle cx="320" cy="70" r="4" fill="#10b981"/>
+                                <circle cx="370" cy="30" r="4" fill="#10b981"/>
+                            </svg>
+                        </div>
+                        <div class="trend-labels">
+                            <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Transactions -->
+                <div class="recent-transactions">
+                    <h2 class="section-title">Recent Transactions</h2>
+                    <div class="transactions-list">
+                        <div class="transaction-item">
+                            <div class="transaction-icon shopping">🛒</div>
+                            <div class="transaction-details">
+                                <h4>Grocery Shopping</h4>
+                                <p>Today at 2:30 PM</p>
+                            </div>
+                            <span class="transaction-amount negative">-125.50</span>
+                        </div>
+                        <div class="transaction-item">
+                            <div class="transaction-icon salary">💼</div>
+                            <div class="transaction-details">
+                                <h4>Monthly Salary</h4>
+                                <p>Yesterday</p>
+                            </div>
+                            <span class="transaction-amount positive">+30,000</span>
+                        </div>
+                        <div class="transaction-item">
+                            <div class="transaction-icon utility">⚡</div>
+                            <div class="transaction-details">
+                                <h4>Electricity Bill</h4>
+                                <p>2 days ago</p>
+                            </div>
+                            <span class="transaction-amount negative">-85.00</span>
+                        </div>
+                        <div class="transaction-item">
+                            <div class="transaction-icon restaurant">🍽️</div>
+                            <div class="transaction-details">
+                                <h4>Restaurant Dinner</h4>
+                                <p>3 days ago</p>
+                            </div>
+                            <span class="transaction-amount negative">-62.35</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Expenses Section -->
+            <section id="expenses" class="section">
+                <div class="section-header">
+                    <h2 class="section-title">Expense Tracker</h2>
+                    <button class="btn-primary" onclick="showExpenseForm()">+ Add Expense</button>
+                </div>
+
+                <!-- Add Expense Form -->
+                <div id="expenseForm" class="form-container hidden">
+                    <form class="expense-form" onsubmit="addExpense(event)">
+                        <div class="form-group">
+                            <label for="expenseName">Description</label>
+                            <input type="text" id="expenseName" placeholder="Enter expense description" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="expenseAmount">Amount</label>
+                                <input type="number" id="expenseAmount" placeholder="0.00" step="0.01" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="expenseCategory">Category</label>
+                                <select id="expenseCategory" required>
+                                    <option value="">Select Category</option>
+                                    <option value="housing">Housing</option>
+                                    <option value="food">Food</option>
+                                    <option value="transport">Transport</option>
+                                    <option value="utilities">Utilities</option>
+                                    <option value="entertainment">Entertainment</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="expenseDate">Date</label>
+                            <input type="date" id="expenseDate" required>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">Add Expense</button>
+                            <button type="button" class="btn-secondary" onclick="hideExpenseForm()">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Expenses List -->
+                <div id="expensesList" class="expenses-list"></div>
+            </section>
+
+            <!-- Budget Section -->
+            <section id="budget" class="section">
+                <div class="section-header">
+                    <h2 class="section-title">Budget Planning</h2>
+                    <button class="btn-primary" onclick="showBudgetForm()">+ Create Budget</button>
+                </div>
+
+                <!-- Add Budget Form -->
+                <div id="budgetForm" class="form-container hidden">
+                    <form class="budget-form" onsubmit="addBudget(event)">
+                        <div class="form-group">
+                            <label for="budgetCategory">Category</label>
+                            <select id="budgetCategory" required>
+                                <option value="">Select Category</option>
+                                <option value="housing">Housing</option>
+                                <option value="food">Food</option>
+                                <option value="transport">Transport</option>
+                                <option value="utilities">Utilities</option>
+                                <option value="entertainment">Entertainment</option>
+                                <option value="shopping">Shopping</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="budgetLimit">Monthly Limit</label>
+                            <input type="number" id="budgetLimit" placeholder="0.00" step="0.01" required>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">Create Budget</button>
+                            <button type="button" class="btn-secondary" onclick="hideBudgetForm()">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Budgets Grid -->
+                <div id="budgetsList" class="budgets-grid"></div>
+            </section>
+
+            <!-- Investments Section -->
+            <section id="investments" class="section">
+                <div class="section-header">
+                    <h2 class="section-title">Investment Portfolio</h2>
+                    <button class="btn-primary" onclick="showInvestmentForm()">+ Add Investment</button>
+                </div>
+
+                <!-- Add Investment Form -->
+                <div id="investmentForm" class="form-container hidden">
+                    <form class="investment-form" onsubmit="addInvestment(event)">
+                        <div class="form-group">
+                            <label for="investmentName">Investment Name</label>
+                            <input type="text" id="investmentName" placeholder="e.g., AAPL Stock, Bitcoin" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="investmentAmount">Investment Amount</label>
+                                <input type="number" id="investmentAmount" placeholder="0.00" step="0.01" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="investmentReturn">Expected Return (%)</label>
+                                <input type="number" id="investmentReturn" placeholder="0.00" step="0.01" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="investmentType">Type</label>
+                            <select id="investmentType" required>
+                                <option value="">Select Type</option>
+                                <option value="stocks">Stocks</option>
+                                <option value="bonds">Bonds</option>
+                                <option value="crypto">Cryptocurrency</option>
+                                <option value="mutual-funds">Mutual Funds</option>
+                                <option value="real-estate">Real Estate</option>
+                            </select>
+                        </div>
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">Add Investment</button>
+                            <button type="button" class="btn-secondary" onclick="hideInvestmentForm()">Cancel</button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Portfolio Overview -->
+                <div class="portfolio-overview">
+                    <div class="portfolio-stat">
+                        <span class="stat-label">Total Invested</span>
+                        <span class="stat-value" id="totalInvested">0.00</span>
+                    </div>
+                    <div class="portfolio-stat">
+                        <span class="stat-label">Total Value</span>
+                        <span class="stat-value" id="totalValue">0.00</span>
+                    </div>
+                    <div class="portfolio-stat">
+                        <span class="stat-label">Total Gain/Loss</span>
+                        <span class="stat-value" id="totalGain">0.00</span>
+                    </div>
+                </div>
+
+                <!-- Investments List -->
+                <div id="investmentsList" class="investments-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
